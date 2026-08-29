@@ -5,21 +5,23 @@ Aplikasi pencatat pengeluaran sederhana dengan tampilan struk belanja yang unik 
 ## ✨ Fitur Utama
 
 - 📝 Pencatatan pengeluaran cepat & mudah
+- 🔔 Pengeluaran rutin & checklist reminder bulanan (auto-match otomatis)
 - 🗂️ Kategori pengeluaran yang bisa dikustomisasi
-- 📊 Laporan bulanan & perbandingan periode
+- 📊 Laporan bulanan, custom range & perbandingan periode
 - 💰 Budget tracking dengan proyeksi tabungan
-- ☁️ Backup otomatis ke Google Drive
-- 🔄 Sinkronisasi antar perangkat
+- ☁️ Backup otomatis & manual ke Google Drive
+- 🔄 Sinkronisasi antar perangkat (Universal Backup)
 - 🎨 Tampilan struk belanja yang unik
 - 🌙 Dark mode support
 - 📱 PWA - bisa diinstall di mobile & desktop
 
 ## 🚀 Tech Stack
 
-- React 18 + Vite
-- Tailwind CSS
-- React Router
-- Google Drive API
+- React 19 + Vite 7
+- Tailwind CSS v4
+- React Router v7
+- Lucide React (Icons)
+- Google Drive API (GIS OAuth2)
 - PWA (Progressive Web App)
 - Capacitor (untuk Android build)
 
@@ -47,14 +49,18 @@ npm run preview
 ```
 
 ### Environment Variables
-Buat file `.env` di root project:
+Salin template `.env.example` menjadi `.env`:
+```bash
+cp .env.example .env
+```
+Isi dengan Google OAuth Client ID kamu:
 ```env
 VITE_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
 ```
 
 ## 🌙 Dark Theme
 
-Aplikasi mendukung dark mode dengan toggle di Dashboard. Theme tersimpan otomatis di localStorage.
+Aplikasi mendukung dark mode dengan toggle di menu Pengaturan. Theme tersimpan otomatis di localStorage.
 
 ### CSS Variables
 Dark theme menggunakan CSS variables yang didefinisikan di `src/index.css`:
