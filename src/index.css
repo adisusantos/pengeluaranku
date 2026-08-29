@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Light mode theme variables */
+  --color-bg-primary: 255 255 255; /* white */
+  --color-bg-secondary: 243 244 246; /* gray-100 */
+  --color-bg-tertiary: 229 231 235; /* gray-200 */
+  
+  --color-text-primary: 17 24 39; /* gray-900 */
+  --color-text-secondary: 55 65 81; /* gray-700 */
+  --color-text-tertiary: 107 114 128; /* gray-600 */
+  --color-text-muted: 156 163 175; /* gray-500 */
+  
+  --color-border-primary: 229 231 235; /* gray-200 */
+  --color-border-secondary: 209 213 219; /* gray-300 */
+}
+
+/* Dark mode theme variables - HITAM LEGAM */
+.dark {
+  --color-bg-primary: 0 0 0; /* pure black / hitam legam */
+  --color-bg-secondary: 18 18 18; /* near black */
+  --color-bg-tertiary: 38 38 38; /* dark gray */
+  
+  --color-text-primary: 255 255 255; /* pure white */
+  --color-text-secondary: 229 231 235; /* gray-200 */
+  --color-text-tertiary: 209 213 219; /* gray-300 */
+  --color-text-muted: 156 163 175; /* gray-500 */
+  
+  --color-border-primary: 38 38 38; /* dark gray */
+  --color-border-secondary: 64 64 64; /* medium gray */
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: rgb(var(--color-bg-primary));
+  color: rgb(var(--color-text-primary));
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Utility classes for theme colors */
+.bg-theme-primary {
+  background-color: rgb(var(--color-bg-primary));
+}
+.bg-theme-secondary {
+  background-color: rgb(var(--color-bg-secondary));
+}
+.bg-theme-tertiary {
+  background-color: rgb(var(--color-bg-tertiary));
+}
+
+.text-theme-primary {
+  color: rgb(var(--color-text-primary));
+}
+.text-theme-secondary {
+  color: rgb(var(--color-text-secondary));
+}
+.text-theme-tertiary {
+  color: rgb(var(--color-text-tertiary));
+}
+.text-theme-muted {
+  color: rgb(var(--color-text-muted));
+}
+
+.border-theme-primary {
+  border-color: rgb(var(--color-border-primary));
+}
+.border-theme-secondary {
+  border-color: rgb(var(--color-border-secondary));
+}
+
+/* Receipt font for struk belanja */
+.receipt-font {
+  font-family: 'Roboto Mono', monospace;
+}

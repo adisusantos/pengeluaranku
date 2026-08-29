@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="h-full overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    
+    <!-- Theme color for status bar -->
+    <meta name="theme-color" content="#000000" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    
+    <!-- iOS specific meta tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="My Budget App" />
+    
+    <!-- Android specific -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>my-budget-app</title>
+    <style>
+      /* Light theme overrides (minimal but broad) */
+      .theme-light body { background: #f5f7fb !important; color: #0b1220 !important; }
+      /* Match classes with opacity variants (e.g., bg-gray-800/80) */
+      .theme-light .bg-gray-900,
+      .theme-light [class*="bg-gray-900/"] { background-color: #f5f7fb !important; }
+      .theme-light .bg-gray-800,
+      .theme-light [class*="bg-gray-800/"] { background-color: #ffffff !important; }
+      .theme-light .bg-gray-700,
+      .theme-light [class*="bg-gray-700/"] { background-color: #eef1f6 !important; }
+      .theme-light .border-gray-700,
+      .theme-light [class*="border-gray-700/"] { border-color: #e3e8ef !important; }
+      .theme-light .border-gray-600,
+      .theme-light [class*="border-gray-600/"] { border-color: #e3e8ef !important; }
+      .theme-light .border-gray-800,
+      .theme-light [class*="border-gray-800/"] { border-color: #e3e8ef !important; }
+
+      /* Text colors mapped to readable light mode */
+      /* Only force dark text when inside gray containers to avoid breaking colored buttons */
+      .theme-light .bg-gray-900 .text-white,
+      .theme-light .bg-gray-800 .text-white,
+      .theme-light .bg-gray-700 .text-white,
+      .theme-light [class*="bg-gray-900/"] .text-white,
+      .theme-light [class*="bg-gray-800/"] .text-white,
+      .theme-light [class*="bg-gray-700/"] .text-white { color: #0b1220 !important; }
+      .theme-light .text-gray-100 { color: #0b1220 !important; }
+      .theme-light .text-gray-200 { color: #1f2937 !important; }
+      .theme-light .text-gray-300 { color: #344054 !important; }
+      .theme-light .text-gray-400 { color: #667085 !important; }
+      .theme-light .text-gray-500 { color: #98a2b3 !important; }
+      .theme-light .text-blue-300 { color: #2563eb !important; }
+
+      /* Inputs/selects using gray backgrounds */
+      .theme-light input.bg-gray-700,
+      .theme-light select.bg-gray-700,
+      .theme-light textarea.bg-gray-700 { background-color: #ffffff !important; color: #0b1220 !important; }
+
+      /* BottomNav specific in light theme */
+      .theme-light .bottom-nav { background: rgba(255,255,255,0.95) !important; border-top-color: #e3e8ef !important; }
+      .theme-light .bottom-nav a { color: #344054 !important; }
+      .theme-light .bottom-nav a:hover { color: #0b1220 !important; }
+      .theme-light .bottom-nav .text-blue-400 { color: #2563eb !important; }
+    </style>
+  </head>
+  <body class="min-h-screen bg-gray-900 overflow-x-hidden m-0">
+    <div id="root" class="w-full max-w-full"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+        // Jika CDN Tailwind dulu dipakai, sekarang build-time via Vite
+        // Konfigurasi warna sudah di src/index.css via @theme
+      </script>
+
+  </body>
+</html>

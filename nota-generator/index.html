@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator Nota - Jajanan Ibun</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🧾 Generator Nota</h1>
+      <p>Jajanan Ibun</p>
+    </header>
+
+    <!-- Tab Navigation -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="buat">Buat Nota</button>
+      <button class="tab-btn" data-tab="history">History</button>
+    </div>
+
+    <!-- Tab: Buat Nota -->
+    <div class="tab-content active" id="tab-buat">
+      <div class="form-section">
+        <h2>Informasi Nota</h2>
+        
+        <div class="form-group">
+          <label>Nomor Nota</label>
+          <input type="text" id="nomorNota" readonly>
+        </div>
+
+        <div class="form-group">
+          <label>Nama Customer</label>
+          <input type="text" id="namaCustomer" placeholder="Masukkan nama customer">
+        </div>
+
+        <div class="form-group">
+          <label>Tanggal</label>
+          <input type="date" id="tanggalNota">
+        </div>
+
+        <h2>Item Belanja</h2>
+        
+        <div id="itemList"></div>
+
+        <button class="btn-add" id="btnTambahItem">+ Tambah Item</button>
+
+        <div class="total-section">
+          <strong>Total: Rp <span id="totalAmount">0</span></strong>
+        </div>
+
+        <div class="action-buttons">
+          <button class="btn-primary" id="btnPreview">Preview Nota</button>
+          <button class="btn-secondary" id="btnReset">Reset</button>
+        </div>
+      </div>
+
+      <!-- Preview Struk -->
+      <div class="preview-section" id="previewSection" style="display: none;">
+        <h2>Preview Nota</h2>
+        <div id="strukPreview"></div>
+        <div class="action-buttons">
+          <button class="btn-success" id="btnExport">💾 Simpan & Export Gambar</button>
+          <button class="btn-secondary" id="btnEditLagi">Edit Lagi</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab: History -->
+    <div class="tab-content" id="tab-history">
+      <div class="search-section">
+        <input type="text" id="searchHistory" placeholder="Cari nota (nama customer atau nomor nota)...">
+      </div>
+
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <!-- Modal untuk view nota -->
+  <div class="modal" id="modalView">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="modalStruk"></div>
+      <div class="action-buttons">
+        <button class="btn-success" id="btnExportModal">💾 Export Gambar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
